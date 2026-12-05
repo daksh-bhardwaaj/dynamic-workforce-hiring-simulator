@@ -2,7 +2,7 @@
 
 A data analytics project built with **Python, MySQL, Excel, and Power BI** to analyze workforce capacity, costs, staffing gaps, and projected hiring requirements under different workload scenarios.
 
-The project follows a practical analytics workflow, starting with messy employee data and ending with an interactive Power BI hiring simulator.
+The project follows a practical Analytics Workflow, starting with messy employee data and ending with an interactive Power BI hiring simulator.
 
 ---
 
