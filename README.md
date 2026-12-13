@@ -12,7 +12,7 @@ The project follows a practical Analytics Workflow, starting with messy employee
 
 ---
 
-## Project Overview
+## Project overview
 
 The project analyzes:
 
