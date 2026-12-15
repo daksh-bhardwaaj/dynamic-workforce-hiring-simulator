@@ -20,7 +20,7 @@ The project analyzes:
 - **Employee capacity**
 - **Workforce costs**
 - **Department and location distribution**
-- **Capacity shortages**
+- **Capacity Shortages**
 - **Projected hiring requirements**
 - **Workload-based hiring scenarios**
 
